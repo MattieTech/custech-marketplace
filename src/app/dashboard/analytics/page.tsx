@@ -14,7 +14,7 @@ import {
 import { formatPrice } from '@/lib/utils';
 
 export const metadata = {
-  title: 'Analytics | CUSTECH Marketplace',
+  title: 'Analytics | Osara Marketplace',
   description: 'View performance metrics for your listings, services, and community interactions.',
 };
 
@@ -72,7 +72,7 @@ export default async function AnalyticsPage() {
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Analytics & Insights</h1>
           <p className="text-sm text-gray-500 mt-1">
-            Track views, interest, and engagement across your CUSTECH Marketplace activities.
+            Track views, interest, and engagement across your Osara Marketplace activities.
           </p>
         </div>
 

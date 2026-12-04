@@ -144,7 +144,7 @@ export function CampusSecuritySOS() {
           <div className="border-t border-gray-200 pt-3 flex flex-col gap-2">
             <Button asChild variant="outline" className="w-full text-xs font-semibold justify-center">
               <Link href="/scam-check" onClick={() => setOpen(false)}>
-                Run CUSTECH Interactive Scam Check
+                Run Osara Interactive Scam Check
               </Link>
             </Button>
             <Button asChild variant="outline" className="w-full text-xs font-semibold justify-center text-red-700 border-red-200 hover:bg-red-50">

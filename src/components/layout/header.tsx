@@ -122,7 +122,7 @@ export function Header() {
             <div className="relative w-8 h-8 rounded-lg bg-emerald-50 p-0.5 flex items-center justify-center border border-emerald-200 shadow-2xs">
               <Image
                 src="/logo.png"
-                alt="CUSTECH Marketplace"
+                alt="Osara Marketplace"
                 width={26}
                 height={26}
                 className="object-contain"
@@ -134,7 +134,7 @@ export function Header() {
               </span>
             </div>
             <div className="flex items-center gap-1 leading-tight">
-              <span className="text-base font-black text-emerald-700 tracking-tight">CUSTECH</span>
+              <span className="text-base font-black text-emerald-700 tracking-tight">Osara</span>
               <span className="text-sm font-bold text-slate-800 tracking-tight">Market</span>
             </div>
           </Link>
@@ -200,14 +200,14 @@ export function Header() {
                   <div className="w-8 h-8 rounded-xl bg-emerald-50 p-1 flex items-center justify-center border border-emerald-200">
                     <Image
                       src="/logo.png"
-                      alt="CUSTECH Marketplace"
+                      alt="Osara Marketplace"
                       width={28}
                       height={28}
                       className="object-contain"
                     />
                   </div>
                   <div className="flex flex-col">
-                    <span className="text-base font-black text-emerald-700 tracking-tight leading-tight">CUSTECH</span>
+                    <span className="text-base font-black text-emerald-700 tracking-tight leading-tight">Osara</span>
                     <span className="text-[10px] font-bold text-slate-400 tracking-wider uppercase">Marketplace</span>
                   </div>
                 </Link>
@@ -491,7 +491,7 @@ export function Header() {
                 </button>
               ) : (
                 <p className="text-[11px] text-center text-slate-400">
-                  CUSTECH Marketplace • Osara, Kogi State
+                  Osara Marketplace • Osara, Kogi State
                 </p>
               )}
             </div>
@@ -507,7 +507,7 @@ export function Header() {
               <div className="relative w-10 h-10 rounded-2xl bg-emerald-50 p-1 flex items-center justify-center border border-emerald-200 group-hover:border-emerald-400 shadow-xs transition-all">
                 <Image
                   src="/logo.png"
-                  alt="CUSTECH Marketplace"
+                  alt="Osara Marketplace"
                   width={32}
                   height={32}
                   className="object-contain"
@@ -520,7 +520,7 @@ export function Header() {
               </div>
               <div className="flex flex-col">
                 <div className="flex items-center gap-1.5 leading-tight">
-                  <span className="text-lg font-black text-emerald-700 tracking-tight">CUSTECH</span>
+                  <span className="text-lg font-black text-emerald-700 tracking-tight">Osara</span>
                   <span className="text-lg font-bold text-slate-900 tracking-tight">Marketplace</span>
                 </div>
                 <div className="flex items-center gap-1.5 mt-0.5">

@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Safety & Anti-Scam Policy | CUSTECH Marketplace",
+  title: "Safety & Anti-Scam Policy | Osara Marketplace",
 }
 
 export default function SafetyPage() {
@@ -13,7 +13,7 @@ export default function SafetyPage() {
       <section className="space-y-4">
         <h2>Our Commitment to Safety</h2>
         <p>
-          CUSTECH Marketplace is built exclusively for our campus community. We implement strict verification processes and monitoring systems to ensure a safe trading environment for all students and staff.
+          Osara Marketplace is built exclusively for our campus community. We implement strict verification processes and monitoring systems to ensure a safe trading environment for all students and staff.
         </p>
       </section>
 

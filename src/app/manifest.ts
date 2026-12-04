@@ -2,8 +2,8 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'CUSTECH Marketplace - Campus Commerce',
-    short_name: 'CUSTECH Mkt',
+    name: 'Osara Marketplace - Campus Commerce',
+    short_name: 'Osara Mkt',
     description: 'The trusted campus marketplace for Confluence University of Science and Technology. Buy, sell, find accommodation, and hire verified student services.',
     start_url: '/?source=pwa',
     scope: '/',

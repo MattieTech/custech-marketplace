@@ -64,7 +64,7 @@ export default async function AdminDashboard() {
               Official Campus Crest • Administrative Authority
             </div>
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              CUSTECH Admin Command Center
+              Osara Admin Command Center
             </h1>
             <p className="text-slate-500 text-sm max-w-xl">
               Confluence University of Science and Technology (Osara). Authorized moderation, dispute resolution, user verification, and campus marketplace governance.

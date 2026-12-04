@@ -108,7 +108,7 @@ export function FundWalletModal({ isOpen, onClose }: FundWalletModalProps) {
           <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-2.5 text-slate-600 text-xs">
             <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0" />
             <span className="text-[11px] leading-relaxed">
-              256-bit encrypted checkout via Paystack. Funds credit your CUSTECH wallet instantly upon confirmation.
+              256-bit encrypted checkout via Paystack. Funds credit your Osara wallet instantly upon confirmation.
             </span>
           </div>
 

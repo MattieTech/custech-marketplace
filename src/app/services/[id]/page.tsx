@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
   if (!item) {
     return {
-      title: 'Service Not Found | CUSTECH Services',
+      title: 'Service Not Found | Osara Services',
       description: 'The requested student freelance service could not be found.',
     };
   }
@@ -31,8 +31,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const images = (item.listing_images || []).map((img: any) => img.url).filter(Boolean);
   const primaryImage = images[0] || `${siteUrl}/og-image.png`;
   const formattedPrice = item.price ? `₦${formatPrice(item.price)}` : 'Contact for Quote';
-  const metaTitle = `${item.title} (${formattedPrice}) | CUSTECH Student Services`;
-  const metaDescription = item.description?.slice(0, 160) || `Hire student talent for ${item.title} on CUSTECH Marketplace. Verified campus freelancers in Osara.`;
+  const metaTitle = `${item.title} (${formattedPrice}) | Osara Student Services`;
+  const metaDescription = item.description?.slice(0, 160) || `Hire student talent for ${item.title} on Osara Marketplace. Verified campus freelancers in Osara.`;
 
   return {
     title: metaTitle,
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       title: metaTitle,
       description: metaDescription,
       url: pageUrl,
-      siteName: 'CUSTECH Student Services',
+      siteName: 'Osara Student Services',
       images: [
         {
           url: primaryImage,
@@ -126,7 +126,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                 </span>
                 {isVerified && (
                   <span className="px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-bold text-xs border border-blue-200 flex items-center gap-1">
-                    <CheckCircle2 className="w-3 h-3 text-blue-600" /> CUSTECH Verified
+                    <CheckCircle2 className="w-3 h-3 text-blue-600" /> Osara Verified
                   </span>
                 )}
               </div>
@@ -205,7 +205,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
 
                   {seller.whatsapp_number && (
                     <a 
-                      href={`https://wa.me/234${seller.whatsapp_number.replace(/^0/, '')}?text=${encodeURIComponent(`Hello, I saw your service "${realListing.title}" on CUSTECH Marketplace.`)}`}
+                      href={`https://wa.me/234${seller.whatsapp_number.replace(/^0/, '')}?text=${encodeURIComponent(`Hello, I saw your service "${realListing.title}" on Osara Marketplace.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="block w-full"

@@ -7,7 +7,7 @@ export default function Loading() {
         mode="splash"
         size="lg"
         theme="light"
-        message="Loading CUSTECH Marketplace..."
+        message="Loading Osara Marketplace..."
       />
     </div>
   );

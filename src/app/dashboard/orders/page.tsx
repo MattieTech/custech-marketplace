@@ -221,7 +221,7 @@ export default function OrdersPage() {
       <div className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 flex items-start gap-3">
         <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
         <div className="text-xs text-emerald-950">
-          <p className="font-bold">CUSTECH Escrow Buyer & Seller Protection</p>
+          <p className="font-bold">Osara Escrow Buyer & Seller Protection</p>
           <p className="text-emerald-800 mt-0.5 leading-relaxed font-medium">
             Funds are locked securely in our audited vault until the buyer receives and inspects the item in person.
             Never confirm receipt until you have thoroughly tested the product on campus.
@@ -524,7 +524,7 @@ export default function OrdersPage() {
               <span>Raise Escrow Dispute</span>
             </DialogTitle>
             <DialogDescription className="text-xs text-slate-500 pt-1">
-              Funds will remain frozen safely in escrow while CUSTECH Marketplace support reviews evidence from both parties.
+              Funds will remain frozen safely in escrow while Osara Marketplace support reviews evidence from both parties.
             </DialogDescription>
           </DialogHeader>
 

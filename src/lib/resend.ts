@@ -27,9 +27,9 @@ export const resend = resendApiKey ? new Resend(resendApiKey) : null;
 // Default sender address: Prefer SMTP sender, then custom domain or Resend testing address
 export const DEFAULT_FROM_EMAIL = 
   process.env.SMTP_FROM || 
-  (smtpUser ? `CUSTECH Marketplace <${smtpUser}>` : null) ||
+  (smtpUser ? `Osara Marketplace <${smtpUser}>` : null) ||
   process.env.RESEND_FROM_EMAIL || 
-  'CUSTECH Marketplace <custechmarket@gmail.com>';
+  'Osara Marketplace <custechmarket@gmail.com>';
 
 /**
  * Unified email sender with priority:
@@ -103,7 +103,7 @@ interface SendVerificationEmailParams {
 }
 
 /**
- * Sends a CUSTECH Marketplace branded email confirmation via Resend
+ * Sends a Osara Marketplace branded email confirmation via Resend
  */
 export async function sendVerificationEmail({
   to,
@@ -111,7 +111,7 @@ export async function sendVerificationEmail({
   verificationUrl,
   otpCode,
 }: SendVerificationEmailParams) {
-  const subject = 'Confirm your CUSTECH Marketplace Account';
+  const subject = 'Confirm your Osara Marketplace Account';
 
   const htmlContent = `
 <!DOCTYPE html>
@@ -119,7 +119,7 @@ export async function sendVerificationEmail({
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confirm Your CUSTECH Account</title>
+  <title>Confirm Your Osara Account</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -242,14 +242,14 @@ export async function sendVerificationEmail({
   <div class="container">
     <div class="header">
       <span class="badge">Official Campus Hub</span>
-      <h1>CUSTECH Marketplace</h1>
+      <h1>Osara Marketplace</h1>
       <p>Confluence University of Science & Technology</p>
     </div>
 
     <div class="content">
       <h2 class="greeting">Hello ${displayName || 'Student'},</h2>
       <p class="text">
-        Welcome to the official <strong>CUSTECH Marketplace</strong>. You are just one step away from buying, selling, finding campus hostels, and connecting safely with verified peers.
+        Welcome to the official <strong>Osara Marketplace</strong>. You are just one step away from buying, selling, finding campus hostels, and connecting safely with verified peers.
       </p>
       
       <p class="text">
@@ -277,10 +277,10 @@ export async function sendVerificationEmail({
 
     <div class="footer">
       <p>
-        This email was sent to ${to} for account verification on the CUSTECH Campus Marketplace.<br>
+        This email was sent to ${to} for account verification on the Osara Marketplace.<br>
         If you did not request this account, you can safely ignore this email.
       </p>
-      <p>© ${new Date().getFullYear()} CUSTECH Marketplace. All rights reserved.</p>
+      <p>© ${new Date().getFullYear()} Osara Marketplace. All rights reserved.</p>
     </div>
   </div>
 </body>
@@ -291,7 +291,7 @@ export async function sendVerificationEmail({
     to,
     subject,
     html: htmlContent,
-    text: `Confirm your CUSTECH Marketplace account by opening this link: ${verificationUrl}${otpCode ? ` (Code: ${otpCode})` : ''}`,
+    text: `Confirm your Osara Marketplace account by opening this link: ${verificationUrl}${otpCode ? ` (Code: ${otpCode})` : ''}`,
   });
 
   if (!result.success) {
@@ -544,11 +544,11 @@ export function generatePromotionalHtml({
       <div class="footer">
         <p>
           You are receiving this campus marketplace update because you have an account on 
-          <a href="${siteUrl}">CUSTECH Marketplace</a>.
+          <a href="${siteUrl}">Osara Marketplace</a>.
         </p>
         <p>
           Confluence University of Science and Technology (CUSTECH), Osara, Kogi State, Nigeria.<br>
-          © ${new Date().getFullYear()} CUSTECH Campus Marketplace. Made for students, by students.
+          © ${new Date().getFullYear()} Osara Marketplace. Made for students, by students.
         </p>
       </div>
     </div>
@@ -649,7 +649,7 @@ export async function sendWelcomeAndReferralFollowupEmail({
   const referralLink = `${siteUrl}/register?ref=${cleanCode}`;
   const verificationUrl = `${siteUrl}/dashboard/verification`;
   const referralsDashboardUrl = `${siteUrl}/dashboard/referrals`;
-  const subject = `Welcome to CUSTECH Marketplace! Claim your verified badge & earn with your referral link 🎓💰`;
+  const subject = `Welcome to Osara Marketplace! Claim your verified badge & earn with your referral link 🎓💰`;
 
   const htmlContent = `
 <!DOCTYPE html>
@@ -657,7 +657,7 @@ export async function sendWelcomeAndReferralFollowupEmail({
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome to CUSTECH Marketplace</title>
+  <title>Welcome to Osara Marketplace</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -808,7 +808,7 @@ export async function sendWelcomeAndReferralFollowupEmail({
     <div class="container">
       <div class="header">
         <span class="badge">Next Steps for Success</span>
-        <h1>Welcome to CUSTECH Marketplace!</h1>
+        <h1>Welcome to Osara Marketplace!</h1>
         <p class="header-sub">Official Campus Hub for Confluence University</p>
       </div>
 
@@ -816,7 +816,7 @@ export async function sendWelcomeAndReferralFollowupEmail({
         <div class="greeting">Hey ${displayName || 'Campus Scholar'} (@${username || 'student'}) 👋,</div>
         
         <p class="intro">
-          Your account is confirmed and ready to go! Here are the <strong>2 most important things</strong> you should do right now to make the most of CUSTECH Marketplace:
+          Your account is confirmed and ready to go! Here are the <strong>2 most important things</strong> you should do right now to make the most of Osara Marketplace:
         </p>
 
         <!-- Step 1: Verification -->
@@ -866,10 +866,10 @@ export async function sendWelcomeAndReferralFollowupEmail({
 
       <div class="footer">
         <p>
-          This email was sent to ${to} because you are registered on CUSTECH Marketplace.<br>
+          This email was sent to ${to} because you are registered on Osara Marketplace.<br>
           Confluence University of Science and Technology (CUSTECH), Osara, Kogi State, Nigeria.
         </p>
-        <p>© ${new Date().getFullYear()} CUSTECH Marketplace. All rights reserved.</p>
+        <p>© ${new Date().getFullYear()} Osara Marketplace. All rights reserved.</p>
       </div>
     </div>
   </div>
@@ -881,7 +881,7 @@ export async function sendWelcomeAndReferralFollowupEmail({
     to,
     subject,
     html: htmlContent,
-    text: `Welcome to CUSTECH Marketplace! Complete your student verification and explore referrals: ${referralLink}`,
+    text: `Welcome to Osara Marketplace! Complete your student verification and explore referrals: ${referralLink}`,
   });
 
   return result;

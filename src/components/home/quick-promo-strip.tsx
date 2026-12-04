@@ -50,7 +50,7 @@ export function QuickPromoStrip() {
     },
     {
       id: 'custech-force',
-      title: 'CUSTECH Force',
+      title: 'Osara Force',
       badge: 'Earn ₦500+',
       href: '/dashboard/referrals',
       gradient: 'from-amber-500 via-orange-500 to-orange-600',

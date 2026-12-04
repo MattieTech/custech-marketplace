@@ -134,7 +134,7 @@ export async function manualVerifyUser(targetUserId: string, reason: string = 'A
     user_id: targetUserId,
     type: 'verification_approved',
     title: 'Account Verified by Administration',
-    body: `Your CUSTECH Marketplace student verification has been granted directly by campus administration (verification fee waived). Reason: ${reason}`
+    body: `Your Osara Marketplace student verification has been granted directly by campus administration (verification fee waived). Reason: ${reason}`
   });
 
   await logAdminAction(user.id, 'manual_verify_user', 'profile', targetUserId, { reason, feeWaived: true });
@@ -640,7 +640,7 @@ export async function revokeAdminRole(targetUserId: string) {
     user_id: targetUserId,
     type: 'role_revoked',
     title: 'Administrative Access Revoked',
-    body: 'Your administrative privileges on CUSTECH Marketplace have been revoked.'
+    body: 'Your administrative privileges on Osara Marketplace have been revoked.'
   });
 
   await logAdminAction(user.id, 'revoke_admin_role', 'user', targetUserId);
@@ -788,7 +788,7 @@ export async function onboardNewAdmin(input: OnboardAdminInput) {
     await adminClient.from('notifications').insert({
       user_id: targetUserId,
       type: 'role_granted',
-      title: 'Welcome to CUSTECH Administration Team',
+      title: 'Welcome to Osara Administration Team',
       body: `You have been onboarded as a ${role.replace('_', ' ')}. You have immediate administrative access to the campus marketplace.`
     });
 

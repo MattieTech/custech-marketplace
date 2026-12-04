@@ -66,7 +66,7 @@ export function OwnershipReceiptModal({
         >
           {/* Watermark */}
           <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none text-7xl font-extrabold text-green-900 uppercase transform -rotate-12">
-            CUSTECH VERIFIED
+            OSARA VERIFIED
           </div>
 
           {/* Certificate Header */}
@@ -74,7 +74,7 @@ export function OwnershipReceiptModal({
             <div className="inline-flex items-center justify-center gap-2 mb-1">
               <School className="w-6 h-6 text-green-700" />
               <span className="text-xs font-bold uppercase tracking-widest text-green-800">
-                {BRAND_NAME || 'CUSTECH Marketplace'}
+                {BRAND_NAME || 'Osara Marketplace'}
               </span>
             </div>
             <h2 className="text-lg font-black tracking-tight text-gray-900 uppercase">
@@ -142,7 +142,7 @@ export function OwnershipReceiptModal({
               <AlertCircle className="w-3.5 h-3.5 text-amber-700" /> Notice to CUSTECH Campus Security & Gate Officers:
             </span>
             <p className="text-amber-800 leading-snug">
-              This document serves as proof of legitimate second-hand transfer between registered university students on CUSTECH Marketplace. The buyer named above is the rightful owner of this item and is authorized to transport it through campus checkpoints.
+              This document serves as proof of legitimate second-hand transfer between registered university students on Osara Marketplace. The buyer named above is the rightful owner of this item and is authorized to transport it through campus checkpoints.
             </p>
           </div>
         </div>

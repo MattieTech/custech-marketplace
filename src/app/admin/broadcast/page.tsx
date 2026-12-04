@@ -3,7 +3,7 @@ import { getBroadcastStatsAction } from './actions';
 import { BroadcastHub } from '@/components/admin/broadcast-hub';
 
 export const metadata = {
-  title: 'Email Broadcasts & Promotions | CUSTECH Admin',
+  title: 'Email Broadcasts & Promotions | Osara Admin',
   description: 'Automated campus promotional email campaigns via Resend',
 };
 

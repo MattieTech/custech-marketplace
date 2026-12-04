@@ -10,7 +10,7 @@ export default function TrustCenterPage() {
           <Shield className="h-16 w-16 mx-auto opacity-90" />
           <h1 className="text-4xl md:text-5xl font-bold">Trust Center</h1>
           <p className="text-lg md:text-xl text-green-50 max-w-2xl mx-auto">
-            Learn how CUSTECH Marketplace keeps our community safe, secure, and transparent.
+            Learn how Osara Marketplace keeps our community safe, secure, and transparent.
           </p>
         </div>
       </div>
@@ -27,7 +27,7 @@ export default function TrustCenterPage() {
             <p>Our platform uses a 3-tier trust system to help you make informed decisions:</p>
             <ul className="list-disc pl-5 space-y-2">
               <li><strong>Registered:</strong> Basic account creation. Email verified.</li>
-              <li><strong>CUSTECH Verified:</strong> User has provided a valid student ID or government ID which we have reviewed.</li>
+              <li><strong>Osara Verified:</strong> User has provided a valid student ID or government ID which we have reviewed.</li>
               <li><strong>Trusted Seller:</strong> Earned through consistent positive reviews and successful transactions.</li>
             </ul>
             <div className="bg-blue-50 text-blue-800 p-4 rounded-lg mt-4 text-sm font-medium">
@@ -61,7 +61,7 @@ export default function TrustCenterPage() {
               <h2 className="text-xl font-semibold text-gray-900">Protected Payments</h2>
             </div>
             <div className="space-y-4 text-gray-600 text-sm">
-              <p>When you pay through CUSTECH Marketplace, your funds are held securely until you receive the item.</p>
+              <p>When you pay through Osara Marketplace, your funds are held securely until you receive the item.</p>
               <p className="font-medium text-gray-900">Never pay outside the platform.</p>
               <p>If something goes wrong, our support team can help mediate and process refunds when appropriate.</p>
             </div>

@@ -113,7 +113,7 @@ export default function DashboardLayout({
             <div className="w-9 h-9 rounded-xl bg-emerald-50 p-1 flex items-center justify-center border border-emerald-200">
               <Image
                 src="/logo.png"
-                alt="CUSTECH Logo"
+                alt="Osara Marketplace Logo"
                 width={28}
                 height={28}
                 className="object-contain"
@@ -121,7 +121,7 @@ export default function DashboardLayout({
             </div>
             <div className="flex flex-col">
               <span className="text-base font-black text-emerald-600 tracking-tight leading-none">
-                CUSTECH
+                Osara
               </span>
               <span className="text-[10px] font-bold text-slate-400 tracking-wider uppercase mt-0.5">
                 Marketplace Dashboard

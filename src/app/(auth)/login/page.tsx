@@ -162,7 +162,7 @@ function LoginForm() {
             disabled={loading}
           >
             {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-            {loading ? 'Signing in & Redirecting...' : 'Sign In to CUSTECH'}
+            {loading ? 'Signing in & Redirecting...' : 'Sign In to Osara Marketplace'}
           </Button>
         </form>
       </CardContent>

@@ -184,7 +184,7 @@ export function RoommateCard({ post, currentUserId }: RoommateCardProps) {
                 className="bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold gap-1.5"
               >
                 <a
-                  href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent(`Hello ${post.creatorName}, I saw your roommate posting on CUSTECH Marketplace ("${post.accommodationDetails.lodgeName}"). Let's discuss pairing up!`)}`}
+                  href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent(`Hello ${post.creatorName}, I saw your roommate posting on Osara Marketplace ("${post.accommodationDetails.lodgeName}"). Let's discuss pairing up!`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

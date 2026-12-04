@@ -46,7 +46,7 @@ export function HandshakePinModal({
       const res = await verifyMeetupHandshakeAction(listingId, inputPin.trim());
       if (res.success) {
         setCompleted(true);
-        toast.success('In-person trade verified! +1 added to your CUSTECH Verified Trades count.', 'Deal Completed');
+        toast.success('In-person trade verified! +1 added to your Osara Verified Trades count.', 'Deal Completed');
         onSuccess?.();
       } else {
         toast.error(res.error || 'PIN verification failed. Ask the buyer for the correct code.', 'Verification Error');
@@ -80,7 +80,7 @@ export function HandshakePinModal({
             <div>
               <h3 className="text-lg font-black text-gray-900">Transaction Confirmed!</h3>
               <p className="text-xs text-gray-600 mt-1">
-                This item has been officially marked as sold. Both buyer and seller have earned trust points on CUSTECH Marketplace.
+                This item has been officially marked as sold. Both buyer and seller have earned trust points on Osara Marketplace.
               </p>
             </div>
 

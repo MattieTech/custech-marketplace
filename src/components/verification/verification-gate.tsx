@@ -55,10 +55,10 @@ export function VerificationGate({ type, children }: VerificationGateProps) {
             </div>
             <div>
               <p className="text-xs sm:text-sm font-bold leading-none">
-                CUSTECH Verified Student Member
+                Osara Verified Student Member
               </p>
               <p className="text-[11px] text-emerald-800/90 mt-1">
-                Your account is verified. All your listings receive the official CUSTECH Verified badge.
+                Your account is verified. All your listings receive the official Osara Verified badge.
               </p>
             </div>
           </div>
@@ -159,7 +159,7 @@ export function VerificationGate({ type, children }: VerificationGateProps) {
             </p>
             <ul className="list-disc pl-5 text-slate-600 space-y-1">
               <li>Eliminates fake campus sellers and scam accounts.</li>
-              <li>Attaches an official <strong>CUSTECH Verified</strong> badge to your profile.</li>
+              <li>Attaches an official <strong>Osara Verified</strong> badge to your profile.</li>
               <li>Enables direct in-person handovers and verified trade receipts.</li>
             </ul>
           </div>

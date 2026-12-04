@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Terms and Conditions | CUSTECH Marketplace",
-  description: "Terms and Conditions for using CUSTECH Marketplace.",
+  title: "Terms and Conditions | Osara Marketplace",
+  description: "Terms and Conditions for using Osara Marketplace.",
 }
 
 export default function TermsPage() {
@@ -18,7 +18,7 @@ export default function TermsPage() {
       <section className="space-y-4">
         <h2>1. Acceptance of Terms</h2>
         <p>
-          By accessing and using CUSTECH Marketplace ("the Platform"), you agree to be bound by these Terms and Conditions. The Platform is designed exclusively for the Confluence University of Science and Technology (CUSTECH) community.
+          By accessing and using Osara Marketplace ("the Platform"), you agree to be bound by these Terms and Conditions. The Platform is designed exclusively for the Confluence University of Science and Technology (CUSTECH) community.
         </p>
       </section>
 
@@ -70,7 +70,7 @@ export default function TermsPage() {
       <section className="space-y-4">
         <h2>8. Limitation of Liability</h2>
         <p>
-          CUSTECH Marketplace acts solely as a venue for buyers and sellers. We do not guarantee the quality, safety, or legality of items advertised. We are not liable for any damages arising from transactions conducted on or off the Platform.
+          Osara Marketplace acts solely as a venue for buyers and sellers. We do not guarantee the quality, safety, or legality of items advertised. We are not liable for any damages arising from transactions conducted on or off the Platform.
         </p>
       </section>
     </div>

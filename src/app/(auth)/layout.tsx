@@ -14,7 +14,7 @@ export default function AuthLayout({
           <div className="w-16 h-16 rounded-2xl bg-white p-2.5 flex items-center justify-center border border-slate-200 shadow-sm group-hover:border-emerald-300 group-hover:shadow-md transition-all">
             <Image
               src="/logo.png"
-              alt="CUSTECH Marketplace Logo"
+              alt="Osara Marketplace Logo"
               width={56}
               height={56}
               className="object-contain"
@@ -23,7 +23,7 @@ export default function AuthLayout({
           </div>
           <div className="text-center">
             <div className="flex items-center justify-center gap-1.5 leading-tight">
-              <span className="text-xl font-black text-emerald-600 tracking-tight">CUSTECH</span>
+              <span className="text-xl font-black text-emerald-600 tracking-tight">Osara</span>
               <span className="text-xl font-bold text-slate-900 tracking-tight">Marketplace</span>
             </div>
             <p className="text-[11px] font-semibold text-slate-400 tracking-wider uppercase mt-0.5">

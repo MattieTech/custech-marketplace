@@ -17,7 +17,7 @@ import {
 import { Button } from '@/components/ui/button';
 
 export const metadata = {
-  title: 'Find a Roommate - CUSTECH Marketplace',
+  title: 'Find a Roommate - Osara Marketplace',
   description: 'Pair with verified CUSTECH students to share and split hostel rent accommodation.',
 };
 

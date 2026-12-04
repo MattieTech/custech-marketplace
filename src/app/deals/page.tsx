@@ -8,7 +8,7 @@ import Link from 'next/link';
 import { formatPrice } from '@/lib/utils';
 
 export const metadata = {
-  title: 'Discounts & Deals - CUSTECH Marketplace',
+  title: 'Discounts & Deals - Osara Marketplace',
   description: 'Exclusive campus student discounts, promotions, and merchant vouchers at CUSTECH.',
 };
 

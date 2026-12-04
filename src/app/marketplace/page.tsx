@@ -11,7 +11,7 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { sanitizeSearchQuery } from '@/lib/utils';
 
 export const metadata = {
-  title: 'Marketplace - CUSTECH',
+  title: 'Marketplace - Osara',
   description: 'Buy and sell within the CUSTECH community',
 };
 

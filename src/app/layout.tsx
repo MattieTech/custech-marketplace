@@ -16,34 +16,34 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://custechmarketplace.vercel.app'),
   title: {
-    default: "CUSTECH Marketplace - Buy, Sell & Connect Safely",
-    template: "%s | CUSTECH Marketplace",
+    default: "Osara Marketplace - Buy, Sell & Connect Safely",
+    template: "%s | Osara Marketplace",
   },
-  description: "The official trusted campus marketplace for Confluence University of Science and Technology (CUSTECH) students. Trade textbooks, gadgets, find campus accommodation, and hire peer services safely with escrow protection.",
-  keywords: ["CUSTECH", "Confluence University", "Osara", "campus marketplace", "student buying and selling", "campus housing", "student services", "escrow", "Kogi state"],
-  authors: [{ name: "CUSTECH Marketplace Team" }],
-  creator: "CUSTECH Marketplace",
-  publisher: "CUSTECH Marketplace",
+  description: "The official trusted campus marketplace for Confluence University of Science and Technology (CUSTECH) and Osara students. Trade textbooks, gadgets, find campus accommodation, and hire peer services safely with escrow protection.",
+  keywords: ["Osara Marketplace", "CUSTECH", "Confluence University", "Osara", "campus marketplace", "student buying and selling", "campus housing", "student services", "escrow", "Kogi state"],
+  authors: [{ name: "Osara Marketplace Team" }],
+  creator: "Osara Marketplace",
+  publisher: "Osara Marketplace",
   openGraph: {
     type: "website",
     locale: "en_NG",
     url: process.env.NEXT_PUBLIC_SITE_URL || 'https://custechmarketplace.vercel.app',
-    siteName: "CUSTECH Marketplace",
-    title: "CUSTECH Marketplace - Buy, Sell & Connect Safely",
-    description: "The trusted campus marketplace for CUSTECH Osara students. Trade safely with verified student badges and campus escrow protection.",
+    siteName: "Osara Marketplace",
+    title: "Osara Marketplace - Buy, Sell & Connect Safely",
+    description: "The trusted campus marketplace for Osara & CUSTECH students. Trade safely with verified student badges and campus escrow protection.",
     images: [
       {
         url: '/og-image.png',
         width: 1024,
         height: 1024,
-        alt: 'CUSTECH Marketplace Logo',
+        alt: 'Osara Marketplace Logo',
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "CUSTECH Marketplace - Campus Commerce & Student Services",
-    description: "The secure, escrow-backed marketplace built exclusively for CUSTECH Osara campus.",
+    title: "Osara Marketplace - Campus Commerce & Student Services",
+    description: "The secure, escrow-backed marketplace built exclusively for Osara & CUSTECH campus.",
     images: ['/og-image.png'],
   },
   icons: {
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'CUSTECH Market',
+    title: 'Osara Market',
   },
   robots: {
     index: true,

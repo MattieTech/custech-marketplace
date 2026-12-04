@@ -268,9 +268,9 @@ export default function VerificationPage() {
         <div className="inline-flex items-center justify-center w-24 h-24 rounded-full bg-green-100 mb-4">
           <ShieldCheck className="h-12 w-12 text-green-600" />
         </div>
-        <h1 className="text-3xl font-bold text-gray-900">You Are CUSTECH Verified!</h1>
+        <h1 className="text-3xl font-bold text-gray-900">You Are Osara Verified!</h1>
         <p className="text-gray-600 text-lg">
-          Your identity and student status have been verified. Your profile now features the official CUSTECH Verified badge across all listings and services.
+          Your identity and student status have been verified. Your profile now features the official Osara Verified badge across all listings and services.
         </p>
       </div>
     );
@@ -443,7 +443,7 @@ export default function VerificationPage() {
                 <span className="text-[11px] text-emerald-700 font-medium">Required for Profile</span>
               </div>
               <p className="text-xs text-gray-600 mb-3">
-                Upload a clear portrait headshot. This photo will be set as your official profile avatar across CUSTECH Marketplace.
+                Upload a clear portrait headshot. This photo will be set as your official profile avatar across Osara Marketplace.
               </p>
 
               <div className="flex items-center gap-4">
@@ -695,7 +695,7 @@ export default function VerificationPage() {
               <h3 className="text-xs font-bold text-gray-900 uppercase tracking-wider">Benefits You Unlock:</h3>
               <div className="flex items-center gap-2 text-xs text-gray-700">
                 <ShieldCheck className="w-4 h-4 text-green-600 flex-shrink-0" />
-                <span>Official CUSTECH Verified badge shown on all your listings</span>
+                <span>Official Osara Verified badge shown on all your listings</span>
               </div>
               <div className="flex items-center gap-2 text-xs text-gray-700">
                 <ShieldCheck className="w-4 h-4 text-green-600 flex-shrink-0" />

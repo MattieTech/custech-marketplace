@@ -49,7 +49,7 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Message cannot exceed 500 characters' }, { status: 400 });
     }
 
-    const systemInstruction = `You are CUSTECH Assistant, an AI helper for CUSTECH Marketplace (Confluence University of Science and Technology, Osara, Kogi State, Nigeria).
+    const systemInstruction = `You are Osara Assistant, an AI helper for Osara Marketplace (Confluence University of Science and Technology, Osara, Kogi State, Nigeria).
 Guidelines:
 1. Provide helpful, accurate advice for students on buying, selling, finding housing, offering services, or campus safety.
 2. Recommend safe meeting locations on campus (e.g. Student Center, Main Library, Faculty buildings during daylight).
@@ -64,7 +64,7 @@ Guidelines:
   } catch (error: any) {
     console.error('AI assistant error:', error);
     return NextResponse.json({ 
-      reply: 'The CUSTECH assistant is temporarily resting. Please remember to trade only in public daylight areas on campus!' 
+      reply: 'The Osara assistant is temporarily resting. Please remember to trade only in public daylight areas on campus!' 
     });
   }
 }

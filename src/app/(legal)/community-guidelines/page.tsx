@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Community Guidelines | CUSTECH Marketplace",
+  title: "Community Guidelines | Osara Marketplace",
 }
 
 export default function GuidelinesPage() {
@@ -11,7 +11,7 @@ export default function GuidelinesPage() {
       </div>
 
       <section className="space-y-4">
-        <h2>Welcome to CUSTECH Marketplace</h2>
+        <h2>Welcome to Osara Marketplace</h2>
         <p>
           Our platform is a dedicated space for the Confluence University of Science and Technology community to buy, sell, and support one another. To maintain a trustworthy environment, all users must adhere to these guidelines.
         </p>
@@ -29,7 +29,7 @@ export default function GuidelinesPage() {
 
       <section className="space-y-4">
         <h2>Prohibited Activities</h2>
-        <p>The following are strictly prohibited on CUSTECH Marketplace:</p>
+        <p>The following are strictly prohibited on Osara Marketplace:</p>
         <ul className="list-disc pl-6 space-y-2">
           <li><strong>Academic Misconduct:</strong> Selling assignments, essays, exams, or offering to complete coursework for others.</li>
           <li><strong>Illegal Items:</strong> Drugs, weapons, stolen goods, or any items prohibited by Nigerian law.</li>

@@ -60,7 +60,7 @@ export function PaySellerModal({ open, onOpenChange, listing, seller }: PaySelle
   const rawPhone = seller.whatsapp_number || seller.phone || ''
   const cleanPhone = rawPhone.replace(/\D/g, '').replace(/^0/, '234')
   const waMessage = encodeURIComponent(
-    `Hello ${seller.display_name}, I am contacting you from CUSTECH Marketplace regarding "${listing.title}" (${formatPrice(listing.price)}). I would like to inspect the item and finalize payment at a safe campus location.`
+    `Hello ${seller.display_name}, I am contacting you from Osara Marketplace regarding "${listing.title}" (${formatPrice(listing.price)}). I would like to inspect the item and finalize payment at a safe campus location.`
   )
   const waUrl = cleanPhone ? `https://wa.me/${cleanPhone}?text=${waMessage}` : null
 
@@ -90,7 +90,7 @@ export function PaySellerModal({ open, onOpenChange, listing, seller }: PaySelle
               <span>ANTI-SCAM SAFETY WARNING</span>
             </div>
             <p className="text-xs text-red-800 leading-relaxed">
-              <strong>DO NOT SEND MONEY IN ADVANCE.</strong> Never transfer funds before you have met the seller in person and physically tested the item in broad daylight. CUSTECH Marketplace cannot reverse direct bank transfers.
+              <strong>DO NOT SEND MONEY IN ADVANCE.</strong> Never transfer funds before you have met the seller in person and physically tested the item in broad daylight. Osara Marketplace cannot reverse direct bank transfers.
             </p>
             <div className="pt-1 flex flex-wrap gap-x-4 gap-y-1">
               <button

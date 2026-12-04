@@ -7,7 +7,7 @@ import { MapPin, ShieldCheck, Star, Building2, ArrowRight, PlusCircle } from 'lu
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Campus Businesses - CUSTECH Marketplace',
+  title: 'Campus Businesses - Osara Marketplace',
   description: 'Directory of verified student-run businesses, vendors, and services at CUSTECH.',
 };
 

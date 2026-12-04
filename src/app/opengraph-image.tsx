@@ -2,7 +2,7 @@
 
 export const runtime = 'nodejs';
 
-export const alt = 'CUSTECH Marketplace - Official Campus Commerce';
+export const alt = 'Osara Marketplace - Official Campus Commerce';
 export const size = {
   width: 1200,
   height: 630,
@@ -48,7 +48,7 @@ export default async function Image() {
               letterSpacing: -2,
             }}
           >
-            CM
+            OM
           </div>
         </div>
 
@@ -62,7 +62,7 @@ export default async function Image() {
             color: '#ffffff',
           }}
         >
-          CUSTECH MARKETPLACE
+          OSARA MARKETPLACE
         </div>
 
         <div

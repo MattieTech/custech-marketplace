@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import React from 'react'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog'
@@ -101,7 +101,7 @@ export function CampusSafeZonesModal({ open, onOpenChange }: CampusSafeZonesModa
           </div>
           <div className="flex items-start gap-2 text-gray-700">
             <CheckCircle2 className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-            <span>Confirm seller identity on their CUSTECH Marketplace profile.</span>
+            <span>Confirm seller identity on their Osara Marketplace profile.</span>
           </div>
         </div>
       </DialogContent>

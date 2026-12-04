@@ -34,7 +34,7 @@ export interface CustechSplashScreenProps {
 
 export function CustechSplashScreen({
   isLoading = true,
-  message = 'Connecting to CUSTECH Campus Network...',
+  message = 'Connecting to Osara Campus Network...',
   size = 'lg',
   blurred = true,
   onExitComplete,
@@ -73,7 +73,7 @@ export function CustechSplashScreen({
               className="mt-8 flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-medium text-emerald-700"
             >
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>CUSTECH Verified Community Platform</span>
+              <span>Osara Verified Community Platform</span>
             </motion.div>
           </div>
         </motion.div>

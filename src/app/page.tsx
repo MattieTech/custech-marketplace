@@ -225,7 +225,7 @@ export default function Home() {
       <section className="py-14 md:py-18 bg-white/70 border-y border-slate-200/60">
         <PageContainer>
           <div className="text-center mb-10 space-y-1.5">
-            <h2 className="text-2xl md:text-3xl font-black text-slate-900 tracking-tight">How CUSTECH Marketplace Works</h2>
+            <h2 className="text-2xl md:text-3xl font-black text-slate-900 tracking-tight">How Osara Marketplace Works</h2>
             <p className="text-xs sm:text-sm font-medium text-slate-500">Simple, secure campus commerce engineered for students</p>
           </div>
           

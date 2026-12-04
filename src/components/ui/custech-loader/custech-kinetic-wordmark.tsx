@@ -56,9 +56,9 @@ export function CustechKineticWordmark({
 
   // Choreographed letter entrance configurations
   const letters: LetterConfig[] = [
-    // C - Slides horizontally from the left
+    // O - Slides horizontally from the left
     {
-      char: 'C',
+      char: 'O',
       color: 'green',
       variants: (d) => ({
         initial: { opacity: 0, x: -22 },
@@ -69,9 +69,9 @@ export function CustechKineticWordmark({
         },
       }),
     },
-    // U - Rises gently into position through a bottom mask
+    // S - Rises gently into position through a bottom mask
     {
-      char: 'U',
+      char: 'S',
       color: 'green',
       variants: (d) => ({
         initial: { opacity: 0, y: 18 },
@@ -82,10 +82,10 @@ export function CustechKineticWordmark({
         },
       }),
     },
-    // S - Horizontal glide & letter-spacing convergence
+    // A - Horizontal glide & letter-spacing convergence
     {
-      char: 'S',
-      color: 'green',
+      char: 'A',
+      color: 'navy',
       variants: (d) => ({
         initial: { opacity: 0, x: -14, scale: 0.94 },
         animate: {
@@ -96,9 +96,9 @@ export function CustechKineticWordmark({
         },
       }),
     },
-    // T - Enters cleanly from above
+    // R - Enters cleanly from above
     {
-      char: 'T',
+      char: 'R',
       color: 'navy',
       variants: (d) => ({
         initial: { opacity: 0, y: -16 },
@@ -109,35 +109,9 @@ export function CustechKineticWordmark({
         },
       }),
     },
-    // E - Reveals through a clean horizontal wipe mask
+    // A - Docks into position with magnetic precision
     {
-      char: 'E',
-      color: 'navy',
-      variants: (d) => ({
-        initial: { opacity: 0, clipPath: 'inset(0% 100% 0% 0%)' },
-        animate: {
-          opacity: 1,
-          clipPath: 'inset(0% 0% 0% 0%)',
-          transition: { duration: d(0.52), delay: d(0.44), ease: [0.22, 1, 0.36, 1] },
-        },
-      }),
-    },
-    // C - Slides into position from the right
-    {
-      char: 'C',
-      color: 'navy',
-      variants: (d) => ({
-        initial: { opacity: 0, x: 18 },
-        animate: {
-          opacity: 1,
-          x: 0,
-          transition: { duration: d(0.54), delay: d(0.52), ease: [0.16, 1, 0.3, 1] },
-        },
-      }),
-    },
-    // H - Docks into position with magnetic precision
-    {
-      char: 'H',
+      char: 'A',
       color: 'navy',
       variants: (d) => ({
         initial: { opacity: 0, y: 14, scale: 0.95 },
@@ -145,7 +119,7 @@ export function CustechKineticWordmark({
           opacity: 1,
           y: 0,
           scale: 1,
-          transition: { duration: d(0.52), delay: d(0.60), ease: [0.16, 1, 0.3, 1] },
+          transition: { duration: d(0.52), delay: d(0.44), ease: [0.16, 1, 0.3, 1] },
         },
       }),
     },

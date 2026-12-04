@@ -678,7 +678,7 @@ export default function SettingsPage() {
             Delete Account
           </CardTitle>
           <CardDescription className="text-xs text-red-600/80">
-            Permanently delete your CUSTECH Marketplace profile, active listings, reviews, and login access.
+            Permanently delete your Osara Marketplace profile, active listings, reviews, and login access.
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">

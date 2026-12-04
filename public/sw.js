@@ -1,5 +1,5 @@
-// CUSTECH Marketplace - Production Service Worker
-const CACHE_NAME = 'custech-marketplace-v1';
+// Osara Marketplace - Production Service Worker
+const CACHE_NAME = 'osara-marketplace-v1';
 const PRECACHE_ASSETS = [
   '/',
   '/marketplace',
@@ -96,7 +96,7 @@ self.addEventListener('push', (event) => {
   if (!event.data) return;
   try {
     const payload = event.data.json();
-    const title = payload.title || 'CUSTECH Marketplace';
+    const title = payload.title || 'Osara Marketplace';
     const options = {
       body: payload.body || 'You have a new campus notification.',
       icon: '/icon-192.png',

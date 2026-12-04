@@ -173,7 +173,7 @@ export function OnboardAdminDialog({ trigger, onSuccess }: OnboardAdminDialogPro
 
   const handleCopyCredentials = () => {
     if (!createdResult) return;
-    const text = `CUSTECH Marketplace Administrator Access:\nEmail: ${createdResult.email}\nPassword: ${createdResult.password || '(User already has an established password)'}\nRole: ${createdResult.role.replace('_', ' ')}\nLogin URL: ${window.location.origin}/login?redirect=/admin`;
+    const text = `Osara Marketplace Administrator Access:\nEmail: ${createdResult.email}\nPassword: ${createdResult.password || '(User already has an established password)'}\nRole: ${createdResult.role.replace('_', ' ')}\nLogin URL: ${window.location.origin}/login?redirect=/admin`;
     navigator.clipboard.writeText(text);
     setCopied(true);
     toast.success('Credentials copied to clipboard!');

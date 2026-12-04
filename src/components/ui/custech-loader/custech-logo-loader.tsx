@@ -52,7 +52,7 @@ export interface CustechLogoLoaderProps {
 
   /**
    * Screen reader accessibility label
-   * @default "Loading CUSTECH Marketplace..."
+   * @default "Loading Osara Marketplace..."
    */
   accessibilityLabel?: string;
 
@@ -70,7 +70,7 @@ export function CustechLogoLoader({
   theme = 'light',
   message,
   className = '',
-  accessibilityLabel = 'Loading CUSTECH Marketplace...',
+  accessibilityLabel = 'Loading Osara Marketplace...',
   onCycleComplete,
 }: CustechLogoLoaderProps) {
   const [iteration, setIteration] = useState(0);

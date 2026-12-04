@@ -100,7 +100,7 @@ export function CallToOrderIcon({ className = '', size = 120 }: IconProps) {
 }
 
 /**
- * 2. CUSTECH Force / Student Ambassadors
+ * 2. Osara Force / Student Ambassadors
  * Vibrant brand badge with bold 3D star and "FORCE" emblem.
  */
 export function CustechForceIcon({ className = '', size = 120 }: IconProps) {
@@ -112,7 +112,7 @@ export function CustechForceIcon({ className = '', size = 120 }: IconProps) {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="CUSTECH Force Icon"
+      aria-label="Osara Force Icon"
     >
       <defs>
         <filter id="cf-shadow" x="-10%" y="-10%" width="130%" height="130%">

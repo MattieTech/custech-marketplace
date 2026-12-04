@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { sanitizeSearchQuery } from '@/lib/utils';
 
 export const metadata = {
-  title: 'Hostels & Housing - CUSTECH Marketplace',
+  title: 'Hostels & Housing - Osara Marketplace',
   description: 'Verified student lodges, apartments, and shared rooms near CUSTECH campus.',
 };
 

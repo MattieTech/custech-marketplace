@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "Privacy Policy | CUSTECH Marketplace",
-  description: "Privacy Policy for CUSTECH Marketplace.",
+  title: "Privacy Policy | Osara Marketplace",
+  description: "Privacy Policy for Osara Marketplace.",
 }
 
 export default function PrivacyPage() {
@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <section className="space-y-4">
         <h2>1. Introduction</h2>
         <p>
-          Welcome to CUSTECH Marketplace. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use our platform.
+          Welcome to Osara Marketplace. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use our platform.
         </p>
       </section>
 

@@ -22,7 +22,7 @@ export function TrustBadge({ level = 'custech_verified', showLabel = true, class
       icon: ShieldCheck,
       color: "text-green-600",
       bg: "bg-green-50",
-      label: "CUSTECH Verified",
+      label: "Osara Verified",
       tooltip: "Verified student or staff of CUSTECH"
     },
     trusted_seller: {

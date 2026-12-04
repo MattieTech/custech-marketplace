@@ -49,7 +49,7 @@ export function ShareButton({
   };
 
   const shareUrl = getCanonicalUrl();
-  const shareText = `Check out "${title}" on CUSTECH Marketplace!`;
+  const shareText = `Check out "${title}" on Osara Marketplace!`;
 
   const handleNativeShare = async () => {
     if (typeof navigator !== 'undefined' && navigator.share) {

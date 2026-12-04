@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { sanitizeSearchQuery } from '@/lib/utils';
 
 export const metadata = {
-  title: 'Student Services - CUSTECH Marketplace',
+  title: 'Student Services - Osara Marketplace',
   description: 'Verified freelance services offered by talented students at Confluence University.',
 };
 
@@ -90,7 +90,7 @@ export default async function ServicesPage({
           is_featured: Boolean(item.is_featured),
           provider_name: sellerName,
           provider_initials: initials,
-          provider_badge: isVerified ? ('CUSTECH Verified' as const) : ('Trusted Seller' as const),
+          provider_badge: isVerified ? ('Osara Verified' as const) : ('Trusted Seller' as const),
           provider_type: isVerified ? ('verified' as const) : ('trusted' as const),
           rating: Number(sellerProfile.rating_avg || 5.0),
           reviews_count: sellerProfile.rating_count || 0,

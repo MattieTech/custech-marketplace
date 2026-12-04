@@ -15,7 +15,7 @@ export async function generateText(prompt: string, systemInstruction?: string): 
     const lower = prompt.toLowerCase();
 
     if (lower.includes('safe') || lower.includes('meet') || lower.includes('zone') || lower.includes('where')) {
-      return `CUSTECH Campus Trade Safety Rules:
+      return `Osara Campus Trade Safety Rules:
 1. Approved Safe Zones: Always meet buyers and sellers in high-traffic campus areas during daylight hours:
    - Student Union Building (SUB) Ground Concourse
    - Central University Library Entrance
@@ -45,17 +45,17 @@ export async function generateText(prompt: string, systemInstruction?: string): 
       return `Off-Campus Lodges & Hostel Inspection Guide:
 1. Never pay upfront deposit or 'agent commitment fee' before physically entering and inspecting the room in Osara or surrounding student lodges.
 2. Verify water supply, electricity metering, gate security, and roof condition in person.
-3. Pay directly to verified caretakers or landlords listed on CUSTECH Marketplace with zero middleman fees.`;
+3. Pay directly to verified caretakers or landlords listed on Osara Marketplace with zero middleman fees.`;
     }
 
     if (lower.includes('discount') || lower.includes('deal') || lower.includes('cheap') || lower.includes('coupon') || lower.includes('code')) {
-      return `CUSTECH Campus Deals & Savings:
+      return `Osara Campus Deals & Savings:
 1. Visit /deals to explore verified clearance discounts and price drops across campus.
 2. Visit /free-items to claim 100% free textbook donations and student giveaways.
 3. Message sellers directly to arrange student-friendly pricing and bundle deals.`;
     }
 
-    return `Welcome to CUSTECH Marketplace AI Support.
+    return `Welcome to Osara Marketplace AI Support.
 I can assist you with:
 - Campus safe trade locations (SUB, Central Library, Osara Main Gate)
 - Student ID & Matriculation verification
@@ -120,7 +120,7 @@ Title: ${title}
 Category: ${category}
 Current Description: ${currentDescription}`;
 
-  const systemInstruction = 'You are an expert copywriter for CUSTECH Marketplace in Nigeria. Improve the description while keeping it truthful, concise, and student-appropriate. Never invent false details. Strictly no emojis.';
+  const systemInstruction = 'You are an expert copywriter for Osara Marketplace in Nigeria. Improve the description while keeping it truthful, concise, and student-appropriate. Never invent false details. Strictly no emojis.';
 
   return generateText(prompt, systemInstruction);
 }
@@ -134,14 +134,14 @@ export async function suggestListingTitle(
 Category: ${category}
 Description: ${description}`;
 
-  const systemInstruction = 'You are a copywriter for CUSTECH Marketplace. Output ONLY the suggested title text with no quotation marks. Strictly no emojis.';
+  const systemInstruction = 'You are a copywriter for Osara Marketplace. Output ONLY the suggested title text with no quotation marks. Strictly no emojis.';
 
   return generateText(prompt, systemInstruction);
 }
 
 export async function getMarketplaceSafetyAdvice(itemType: string, category: string): Promise<string> {
   const prompt = `Provide 3 concise, highly relevant safety tips for a CUSTECH student buying or selling a ${category} (${itemType}) on campus.`;
-  const systemInstruction = 'You are the CUSTECH Campus Safety Advisor. Provide direct, bulleted safety tips for Nigerian university students without emojis or accusatory language.';
+  const systemInstruction = 'You are the Osara Campus Safety Advisor. Provide direct, bulleted safety tips for Nigerian university students without emojis or accusatory language.';
 
   return generateText(prompt, systemInstruction);
 }
@@ -155,7 +155,7 @@ export interface AISearchAnalysis {
 }
 
 export async function aiInterpretSearch(userQuery: string): Promise<AISearchAnalysis> {
-  const prompt = `You are an AI Search Engine Parser for CUSTECH Campus Marketplace in Osara, Nigeria.
+  const prompt = `You are an AI Search Engine Parser for Osara Marketplace in Osara, Nigeria.
 Analyze this user search query: "${userQuery}"
 
 Output a STRICT raw JSON object with no markdown fences, no formatting, no emojis, with these exact keys:

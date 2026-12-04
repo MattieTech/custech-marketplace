@@ -52,14 +52,14 @@ export default function ReferralsPage() {
 
   const handleWhatsAppShare = () => {
     const text = encodeURIComponent(
-      `Hey! Join me on CUSTECH Marketplace to buy, sell items, find student hostels, and book verified campus services safely. Sign up using my referral link:\n${shareLink}`
+      `Hey! Join me on Osara Marketplace to buy, sell items, find student hostels, and book verified campus services safely. Sign up using my referral link:\n${shareLink}`
     );
     window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
   };
 
   const handleTwitterShare = () => {
     const text = encodeURIComponent(
-      `Join CUSTECH Marketplace, the verified campus student platform for deals, hostels, and services:\n${shareLink}`
+      `Join Osara Marketplace, the verified campus student platform for deals, hostels, and services:\n${shareLink}`
     );
     window.open(`https://twitter.com/intent/tweet?text=${text}`, '_blank');
   };

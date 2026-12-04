@@ -19,7 +19,7 @@ export interface ServiceItem {
   is_featured?: boolean;
   provider_name: string;
   provider_initials: string;
-  provider_badge: 'Trusted Seller' | 'CUSTECH Verified';
+  provider_badge: 'Trusted Seller' | 'Osara Verified';
   provider_type: 'trusted' | 'verified';
   rating: number;
   reviews_count: number;
@@ -134,7 +134,7 @@ export function ServiceCard({ service }: ServiceCardProps) {
                 {service.provider_type === 'verified' ? (
                   <span className="inline-flex items-center gap-1 px-1.5 py-0.2 rounded-full text-[9px] font-semibold bg-blue-50 border border-blue-200 text-blue-700">
                     <ShieldCheck className="w-2.5 h-2.5 text-blue-600" />
-                    <span>CUSTECH Verified</span>
+                    <span>Osara Verified</span>
                   </span>
                 ) : (
                   <span className="inline-flex items-center gap-1 px-1.5 py-0.2 rounded-full text-[9px] font-semibold bg-purple-50 border border-purple-200 text-purple-700">

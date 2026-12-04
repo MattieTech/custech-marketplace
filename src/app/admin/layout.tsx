@@ -57,7 +57,7 @@ export default async function AdminLayout({ children }: { children: ReactNode })
         <div className="p-4 border-b border-slate-800">
           <Link href="/admin" className="flex items-center space-x-2">
             <ShieldCheck className="h-6 w-6 text-emerald-500" />
-            <span className="font-bold text-lg">CUSTECH Admin</span>
+            <span className="font-bold text-lg">Osara Admin</span>
           </Link>
         </div>
         <nav className="flex-1 overflow-y-auto py-4">

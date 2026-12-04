@@ -49,7 +49,7 @@ export default function WalletPage() {
   if (loading && !walletData) {
     return (
       <div className="flex h-[60vh] items-center justify-center">
-        <CustechLogoLoader mode="in-app" size="md" message="Loading your CUSTECH wallet..." />
+        <CustechLogoLoader mode="in-app" size="md" message="Loading your Osara wallet..." />
       </div>
     );
   }

@@ -10,7 +10,7 @@ import { CATEGORIES } from "@/lib/constants"
 import { sanitizeSearchQuery } from "@/lib/utils"
 
 export const metadata = {
-  title: "Free Items | CUSTECH Marketplace",
+  title: "Free Items | Osara Marketplace",
   description: "Items being given away for free by the CUSTECH community.",
 }
 

@@ -24,7 +24,7 @@ export const PRESET_EMAIL_CAMPAIGNS: CampaignTemplate[] = [
     tag: 'Humor & Pidgin',
     tone: 'pidgin_humor',
     subject: 'Omo, who dey sell cheap iPhone & mini fridge for campus? 👀',
-    previewText: 'Fresh deals don land on CUSTECH Marketplace! Grab dem before hostel mate carry am go.',
+    previewText: 'Fresh deals don land on Osara Marketplace! Grab dem before hostel mate carry am go.',
     badge: '🔥 HOT CAMPUS DEALS',
     headline: 'No Go Carry Last This Semester!',
     bodyParagraphs: [
@@ -55,7 +55,7 @@ export const PRESET_EMAIL_CAMPAIGNS: CampaignTemplate[] = [
     headline: 'Say Goodbye to 50k Agent Wahala!',
     bodyParagraphs: [
       'Finding a quiet, clean, and secure lodge around CUSTECH shouldn\'t give you high blood pressure or drain your pocket with bogus "inspection fees".',
-      'On CUSTECH Marketplace, verified students and lodge owners list single rooms, self-contain apartments, and shared flats directly.',
+      'On Osara Marketplace, verified students and lodge owners list single rooms, self-contain apartments, and shared flats directly.',
       'Check water situation, light availability, walk distance to campus gate, and contact owners directly without any agent in between.'
     ],
     bulletPoints: [
@@ -82,7 +82,7 @@ export const PRESET_EMAIL_CAMPAIGNS: CampaignTemplate[] = [
     bodyParagraphs: [
       'Look around your hostel room right now.',
       'That 100L or 200L textbook you don finish with, the extra pair of sneakers you rarely wear, that spare pressing iron or fan — another student on campus is looking for it and ready to pay today.',
-      'Instead of letting it collect dust till you graduate, snap 2 clear photos, post it on CUSTECH Marketplace in under 60 seconds, and collect your money straight into your OPay, PalmPay, or bank account.'
+      'Instead of letting it collect dust till you graduate, snap 2 clear photos, post it on Osara Marketplace in under 60 seconds, and collect your money straight into your OPay, PalmPay, or bank account.'
     ],
     bulletPoints: [
       '📸 Free to post: takes less than 1 minute',
@@ -108,7 +108,7 @@ export const PRESET_EMAIL_CAMPAIGNS: CampaignTemplate[] = [
     bodyParagraphs: [
       'Need a fresh haircut before Monday morning 8am class? Craving hot homemade jollof or meat pies delivered to your lodge doorstep?',
       'Or you need project typing, graphic design, laptop repairs, or phone screen fixing without leaving campus?',
-      'Our CUSTECH Services Directory connects you with talented student hustlers who do the job well, at student-friendly prices!'
+      'Our Osara Services Directory connects you with talented student hustlers who do the job well, at student-friendly prices!'
     ],
     bulletPoints: [
       '💇‍♂️ Barbers & Hair stylists in student lodges',
@@ -127,12 +127,12 @@ export const PRESET_EMAIL_CAMPAIGNS: CampaignTemplate[] = [
     description: 'Curated weekly recap of new verified student deals, clearance sales, and campus freebies.',
     tag: 'Weekly Digest',
     tone: 'weekly_digest',
-    subject: 'Weekend campus market drops: What\'s new on CUSTECH Marketplace 🚀',
-    previewText: 'See what verified students just listed on CUSTECH Marketplace this week.',
+    subject: 'Weekend campus market drops: What\'s new on Osara Marketplace 🚀',
+    previewText: 'See what verified students just listed on Osara Marketplace this week.',
     badge: '✨ WEEKEND CAMPUS DIGEST',
     headline: 'Fresh Listings Just Dropped This Week',
     bodyParagraphs: [
-      'Over 50 new items, services, and student hostel accommodations were published on CUSTECH Marketplace this week.',
+      'Over 50 new items, services, and student hostel accommodations were published on Osara Marketplace this week.',
       'From discounted textbooks and scientific calculators to room accessories, sneakers, and freelance tutoring, see what your fellow students have available before someone else buys them!'
     ],
     bulletPoints: [
@@ -157,7 +157,7 @@ export const PRESET_EMAIL_CAMPAIGNS: CampaignTemplate[] = [
     badge: '🛡️ STUDENT BADGE & REWARDS',
     headline: 'Level Up Your Account & Earn While in School!',
     bodyParagraphs: [
-      'Welcome to CUSTECH Marketplace! If you have not completed your Student ID verification, you are missing out on the best perks on campus.',
+      'Welcome to Osara Marketplace! If you have not completed your Student ID verification, you are missing out on the best perks on campus.',
       '1. Get Your Green Verified Badge: Buyers trust verified sellers 5x more. It takes only 60 seconds to upload your student ID card or portal screenshot.',
       '2. Refer Course Mates & Earn: You have a personal referral link. Share it with friends, course mates, and lodge WhatsApp groups. Whenever they join and trade, you earn cash rewards straight into your wallet!'
     ],

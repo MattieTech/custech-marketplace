@@ -10,7 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { CATEGORIES } from "@/lib/constants"
 
 export const metadata = {
-  title: "I Need | CUSTECH Marketplace",
+  title: "I Need | Osara Marketplace",
   description: "Post a request and let the community help you find what you need.",
 }
 

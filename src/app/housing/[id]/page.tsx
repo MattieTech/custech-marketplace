@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
   if (!prop) {
     return {
-      title: 'Hostel Not Found | CUSTECH Lodges',
+      title: 'Hostel Not Found | Osara Lodges',
       description: 'The requested student accommodation could not be found.',
     };
   }
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const images = (prop.listing_images || []).map((img: any) => img.url).filter(Boolean);
   const primaryImage = images[0] || `${siteUrl}/og-image.png`;
   const formattedPrice = prop.price ? `₦${formatPrice(prop.price)}/year` : 'Rent negotiable';
-  const metaTitle = `${prop.title} (${formattedPrice}) | CUSTECH Lodges & Hostels`;
+  const metaTitle = `${prop.title} (${formattedPrice}) | Osara Lodges & Hostels`;
   const metaDescription = prop.description?.slice(0, 160) || `Check out ${prop.title} in ${prop.location || 'Osara'}. Verified student housing near CUSTECH campus.`;
 
   return {
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       title: metaTitle,
       description: metaDescription,
       url: pageUrl,
-      siteName: 'CUSTECH Marketplace Housing',
+      siteName: 'Osara Marketplace Housing',
       images: [
         {
           url: primaryImage,
@@ -247,7 +247,7 @@ export default async function PropertyDetailPage({ params }: { params: Promise<{
                   </Link>
                   {seller.whatsapp_number && (
                     <a 
-                      href={`https://wa.me/234${seller.whatsapp_number.replace(/^0/, '')}?text=${encodeURIComponent(`Hello, I saw your accommodation listing "${realProperty.title}" on CUSTECH Marketplace.`)}`}
+                      href={`https://wa.me/234${seller.whatsapp_number.replace(/^0/, '')}?text=${encodeURIComponent(`Hello, I saw your accommodation listing "${realProperty.title}" on Osara Marketplace.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="block w-full"

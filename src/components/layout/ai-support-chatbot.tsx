@@ -27,7 +27,7 @@ export function AiSupportChatbot() {
     {
       id: 'welcome',
       role: 'assistant',
-      text: 'Hello! I am your CUSTECH Campus AI Assistant. How can I help you with buying, selling, student verification, hostel accommodation, or campus trade safety today?',
+      text: 'Hello! I am your Osara Marketplace AI Assistant. How can I help you with buying, selling, student verification, hostel accommodation, or campus trade safety today?',
       timestamp: 'Just now',
     },
   ]);
@@ -98,7 +98,7 @@ export function AiSupportChatbot() {
       const errorMsg: ChatMessage = {
         id: (Date.now() + 1).toString(),
         role: 'assistant',
-        text: 'CUSTECH AI Assistant is temporarily optimizing its connection. Remember: Never pay for items or hostels in advance before physical inspection!',
+        text: 'Osara AI Assistant is temporarily optimizing its connection. Remember: Never pay for items or hostels in advance before physical inspection!',
         timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
       };
       setMessages((prev) => [...prev, errorMsg]);
@@ -136,7 +136,7 @@ export function AiSupportChatbot() {
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
           className="group flex items-center gap-2.5 bg-[#032b1b] hover:bg-[#064e3b] text-white px-5 py-2.5 rounded-full shadow-2xl hover:shadow-emerald-950/50 transition-all duration-300 font-bold text-xs sm:text-sm border border-emerald-600/40 active:scale-95 select-none"
-          aria-label="Open CUSTECH AI Customer Support"
+          aria-label="Open Osara Marketplace AI Customer Support"
         >
           <div className="w-5 h-5 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
             <Bot className="w-4 h-4 text-white" />
@@ -170,7 +170,7 @@ export function AiSupportChatbot() {
 
                 <div className="space-y-0.5">
                   <div className="flex items-center gap-1.5">
-                    <h3 className="text-xs sm:text-sm font-bold leading-none">CUSTECH AI Helpdesk</h3>
+                    <h3 className="text-xs sm:text-sm font-bold leading-none">Osara AI Helpdesk</h3>
                     <span className="bg-emerald-500/25 border border-emerald-400/30 text-emerald-300 text-[9px] font-bold px-1.5 py-0.5 rounded-md uppercase">
                       24/7 Support
                     </span>
@@ -249,7 +249,7 @@ export function AiSupportChatbot() {
                 <div className="flex items-center gap-2 text-emerald-700 bg-white border border-emerald-100 px-3 py-2 rounded-2xl rounded-tl-none w-fit shadow-2xs">
                   <Bot className="w-3.5 h-3.5 animate-pulse text-emerald-600" />
                   <span className="text-xs font-semibold text-gray-500">
-                    CUSTECH AI is thinking...
+                    Osara AI is thinking...
                   </span>
                   <span className="flex gap-1">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-bounce" />
@@ -266,7 +266,7 @@ export function AiSupportChatbot() {
               <span className="font-medium text-emerald-950">Need human officer?</span>
               <a
                 href={process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP 
-                  ? `https://wa.me/${process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP.replace(/[^0-9]/g, '')}?text=Hello%20CUSTECH%20Support%2C%20I%20need%20human%20assistance`
+                  ? `https://wa.me/${process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP.replace(/[^0-9]/g, '')}?text=Hello%20Osara%20Marketplace%20Support%2C%20I%20need%20human%20assistance`
                   : "/trust"}
                 className="font-bold text-emerald-700 hover:text-emerald-800 hover:underline flex items-center gap-1"
               >

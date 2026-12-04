@@ -100,7 +100,7 @@ export function BuyWithEscrowModal({ open, onOpenChange, listing, seller }: BuyW
             <span>Platform Escrow Protection</span>
           </div>
           <DialogTitle className="text-xl font-black text-slate-900 mt-2">
-            Buy with CUSTECH Escrow
+            Buy with Osara Escrow
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-500">
             Funds are held safely by the marketplace until you receive and verify the item.

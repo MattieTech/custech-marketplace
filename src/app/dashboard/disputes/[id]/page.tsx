@@ -6,7 +6,7 @@ import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
 
 export const metadata = {
-  title: "Dispute Details | CUSTECH Marketplace",
+  title: "Dispute Details | Osara Marketplace",
 }
 
 interface DisputeDetailPageProps {

@@ -50,10 +50,10 @@ export default function LoaderDemoPage() {
               <span className="text-xs text-gray-500">Vector SVG + Framer Motion</span>
             </div>
             <h1 className="text-3xl md:text-4xl font-black text-gray-900 dark:text-white tracking-tight">
-              CUSTECH Marketplace Brand Loader
+              Osara Marketplace Brand Loader
             </h1>
             <p className="text-gray-600 dark:text-gray-400 mt-1 max-w-2xl">
-              Original choreographed letter-reveal animation designed specifically for CUSTECH Marketplace. 
+              Original choreographed letter-reveal animation designed specifically for Osara Marketplace. 
               Zero generic spinners, zero bounce/cartoons, pure fintech-grade kinetic choreography.
             </p>
           </div>
@@ -212,7 +212,7 @@ export default function LoaderDemoPage() {
               100% Brand Fidelity Verification
             </CardTitle>
             <CardDescription>
-              The kinetic animation assembles directly into the exact typography, colors, and proportions of the official CUSTECH Marketplace logo.
+              The kinetic animation assembles directly into the exact typography, colors, and proportions of the official Osara Marketplace logo.
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -225,7 +225,7 @@ export default function LoaderDemoPage() {
                 <div className="relative w-64 h-64">
                   <Image
                     src="/logo.png"
-                    alt="Official CUSTECH Marketplace Logo"
+                    alt="Official Osara Marketplace Logo"
                     fill
                     className="object-contain"
                     priority
@@ -370,7 +370,7 @@ export default function LoaderDemoPage() {
 export default function Loading() {
   return (
     <div className="min-h-[60vh] flex items-center justify-center">
-      <CustechLogoLoader mode="splash" size="lg" message="Loading CUSTECH Marketplace..." />
+      <CustechLogoLoader mode="splash" size="lg" message="Loading Osara Marketplace..." />
     </div>
   );
 }`}
@@ -409,7 +409,7 @@ export default function Loading() {
       {/* Fullscreen Splash Modal Tester */}
       <CustechSplashScreen
         isLoading={splashOpen}
-        message="Booting CUSTECH Marketplace..."
+        message="Booting Osara Marketplace..."
         size="lg"
         onExitComplete={() => setSplashOpen(false)}
       />

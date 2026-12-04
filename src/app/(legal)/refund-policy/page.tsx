@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Refund Policy | CUSTECH Marketplace",
+  title: "Refund Policy | Osara Marketplace",
 }
 
 export default function RefundPolicyPage() {
@@ -13,7 +13,7 @@ export default function RefundPolicyPage() {
       <section className="space-y-4">
         <h2>1. Platform Payments</h2>
         <p>
-          CUSTECH Marketplace provides secure payment integration via Paystack. While we facilitate these payments, the actual transaction occurs between the buyer and seller.
+          Osara Marketplace provides secure payment integration via Paystack. While we facilitate these payments, the actual transaction occurs between the buyer and seller.
         </p>
       </section>
 
@@ -44,7 +44,7 @@ export default function RefundPolicyPage() {
       <section className="space-y-4">
         <h2>5. Dispute Resolution Process</h2>
         <p>
-          When a dispute is opened, our administration team will review evidence provided by both parties (photos, messages, listing details). If the dispute is resolved in favor of the buyer, a refund will be issued. The decision of the CUSTECH Marketplace administration is final.
+          When a dispute is opened, our administration team will review evidence provided by both parties (photos, messages, listing details). If the dispute is resolved in favor of the buyer, a refund will be issued. The decision of the Osara Marketplace administration is final.
         </p>
       </section>
 

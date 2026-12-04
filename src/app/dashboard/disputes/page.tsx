@@ -9,7 +9,7 @@ import Link from "next/link"
 import { formatPrice, formatDate } from "@/lib/utils"
 
 export const metadata = {
-  title: "Dispute Center | CUSTECH Marketplace",
+  title: "Dispute Center | Osara Marketplace",
 }
 
 export default async function DisputesPage() {

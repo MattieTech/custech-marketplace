@@ -63,8 +63,8 @@ function SearchParamToastHandler() {
     } else if (errorMsg) {
       toast.error(decodeURIComponent(errorMsg))
     } else if (toastMsg) {
-      if (toastMsg === 'login_success') toast.success('Welcome back to CUSTECH Marketplace!')
-      else if (toastMsg === 'registered') toast.success('Account created successfully! Welcome to CUSTECH.')
+      if (toastMsg === 'login_success') toast.success('Welcome back to Osara Marketplace!')
+      else if (toastMsg === 'registered') toast.success('Account created successfully! Welcome to Osara Marketplace.')
       else if (toastMsg === 'logged_out') toast.info('You have been logged out safely.')
       else if (toastMsg === 'listing_created') toast.success('Your listing has been published to the marketplace!')
       else toast.info(decodeURIComponent(toastMsg))

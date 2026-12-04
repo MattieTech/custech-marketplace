@@ -12,14 +12,14 @@ export function Footer() {
               <div className="w-11 h-11 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-sm">
                 <Image
                   src="/logo.png"
-                  alt="CUSTECH Marketplace Logo"
+                  alt="Osara Marketplace Logo"
                   width={36}
                   height={36}
                   className="object-contain"
                 />
               </div>
               <div className="flex flex-col">
-                <span className="text-lg font-black text-green-400 tracking-tight leading-none">CUSTECH</span>
+                <span className="text-lg font-black text-green-400 tracking-tight leading-none">Osara</span>
                 <span className="text-[10px] font-semibold text-gray-300 tracking-[0.25em] uppercase mt-1">Marketplace</span>
               </div>
             </Link>
@@ -66,7 +66,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-400">
-            &copy; {new Date().getFullYear()} CUSTECH Marketplace. All rights reserved.
+            &copy; {new Date().getFullYear()} Osara Marketplace. All rights reserved.
           </p>
         </div>
       </div>

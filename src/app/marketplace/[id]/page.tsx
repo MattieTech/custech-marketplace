@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
   if (!listing) {
     return {
-      title: 'Item Not Found | CUSTECH Marketplace',
+      title: 'Item Not Found | Osara Marketplace',
       description: 'The requested campus listing could not be found.',
     };
   }
@@ -36,8 +36,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const images = (listing.listing_images || []).map((img: any) => img.url).filter(Boolean);
   const primaryImage = images[0] || `${siteUrl}/og-image.png`;
   const formattedPrice = listing.price ? `₦${formatPrice(listing.price)}` : 'Contact for Price';
-  const metaTitle = `${listing.title} (${formattedPrice}) | CUSTECH Marketplace`;
-  const metaDescription = listing.description?.slice(0, 160) || `Buy ${listing.title} on CUSTECH Marketplace. Verified student seller, safe campus pickup in Osara.`;
+  const metaTitle = `${listing.title} (${formattedPrice}) | Osara Marketplace`;
+  const metaDescription = listing.description?.slice(0, 160) || `Buy ${listing.title} on Osara Marketplace. Verified student seller, safe campus pickup in Osara.`;
 
   return {
     title: metaTitle,
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       title: metaTitle,
       description: metaDescription,
       url: pageUrl,
-      siteName: 'CUSTECH Marketplace',
+      siteName: 'Osara Marketplace',
       images: [
         {
           url: primaryImage,

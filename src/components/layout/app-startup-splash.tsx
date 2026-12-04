@@ -7,7 +7,7 @@ import { ShieldCheck } from 'lucide-react';
 
 export function AppStartupSplash() {
   const [showSplash, setShowSplash] = useState(false);
-  const [statusMessage, setStatusMessage] = useState('Welcome to CUSTECH Marketplace');
+  const [statusMessage, setStatusMessage] = useState('Welcome to Osara Marketplace');
 
   useEffect(() => {
     // Only show once per browser session
@@ -54,7 +54,7 @@ export function AppStartupSplash() {
           className="fixed inset-0 z-[999999] bg-white flex flex-col items-center justify-center p-6 select-none"
           role="dialog"
           aria-modal="true"
-          aria-label="CUSTECH Marketplace Startup"
+          aria-label="Osara Marketplace Startup"
         >
           {/* Subtle Skip button in top corner */}
           <button

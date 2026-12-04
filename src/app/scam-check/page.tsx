@@ -166,7 +166,7 @@ export default function ScamCheckPage() {
                       {isVerified ? (
                         <div className="flex items-center gap-1.5 text-emerald-800 bg-emerald-100 border border-emerald-300 px-3 py-1.5 rounded-full text-xs font-bold shadow-xs">
                           <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                          <span>CUSTECH Verified Student</span>
+                          <span>Osara Verified Student</span>
                         </div>
                       ) : (
                         <div className="flex items-center gap-1.5 text-amber-800 bg-amber-100 border border-amber-300 px-3 py-1.5 rounded-full text-xs font-bold shadow-xs">
@@ -244,7 +244,7 @@ export default function ScamCheckPage() {
                 <AlertTriangle className="w-10 h-10 text-amber-500 mx-auto" />
                 <h3 className="font-bold text-base text-slate-900">No Member Found</h3>
                 <p className="text-xs text-slate-500 max-w-sm mx-auto">
-                  We couldn't find any member with username or name matching <span className="font-mono font-bold text-slate-700">"{query}"</span>. If someone claims to be on CUSTECH Marketplace, verify their username spelling carefully.
+                  We couldn't find any member with username or name matching <span className="font-mono font-bold text-slate-700">"{query}"</span>. If someone claims to be on Osara Marketplace, verify their username spelling carefully.
                 </p>
               </Card>
             )}

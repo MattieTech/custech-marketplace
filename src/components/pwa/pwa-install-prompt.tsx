@@ -105,7 +105,7 @@ export function PwaInstallPrompt() {
               <div className="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md border border-slate-700">
                 <Image
                   src="/logo.png"
-                  alt="CUSTECH Marketplace App"
+                  alt="Osara Marketplace App"
                   width={36}
                   height={36}
                   className="object-contain"
@@ -118,7 +118,7 @@ export function PwaInstallPrompt() {
 
             <div className="flex-1 min-w-0 pr-4">
               <div className="flex items-center gap-1.5 flex-wrap">
-                <h2 className="text-sm font-black text-white tracking-tight">Install CUSTECH App</h2>
+                <h2 className="text-sm font-black text-white tracking-tight">Install Osara Market App</h2>
                 <span className="text-[10px] uppercase font-bold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                   PWA
                 </span>
@@ -248,7 +248,7 @@ export function PwaInstallHeaderButton() {
     <>
       <button
         onClick={handleClick}
-        title="Install CUSTECH Marketplace Web App"
+        title="Install Osara Marketplace Web App"
         className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100/80 border border-emerald-200/80 text-xs font-bold transition-all active:scale-95 shadow-2xs group"
       >
         <Download className="w-3.5 h-3.5 text-emerald-600 group-hover:animate-bounce" />

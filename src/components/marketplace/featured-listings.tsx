@@ -133,7 +133,7 @@ export async function FeaturedListings() {
                   {item.seller_type === 'verified' ? (
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-blue-50 border border-blue-200 text-blue-700">
                       <CheckCircle2 className="w-3 h-3 text-blue-600" />
-                      <span>CUSTECH Verified</span>
+                      <span>Osara Verified</span>
                     </span>
                   ) : (
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-purple-50 border border-purple-200 text-purple-700">

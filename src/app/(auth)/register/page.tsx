@@ -425,7 +425,7 @@ function RegisterForm() {
             disabled={loading || (usernameStatus.checked && !usernameStatus.available)}
           >
             {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-            Create CUSTECH Account
+            Create Osara Account
           </Button>
         </form>
       </CardContent>

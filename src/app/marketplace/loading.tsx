@@ -1,4 +1,4 @@
-﻿import { CustechLogoLoader } from '@/components/ui/custech-loader';
+import { CustechLogoLoader } from '@/components/ui/custech-loader';
 
 export default function MarketplaceLoading() {
   return (
@@ -7,7 +7,7 @@ export default function MarketplaceLoading() {
         mode="splash"
         size="lg"
         theme="light"
-        message="Loading CUSTECH Marketplace..."
+        message="Loading Osara Marketplace..."
       />
     </div>
   );

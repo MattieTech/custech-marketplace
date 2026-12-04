@@ -1,6 +1,6 @@
-export const BRAND_NAME = 'CUSTECH Marketplace'
+export const BRAND_NAME = 'Osara Marketplace'
 export const BRAND_TAGLINE = 'Buy. Sell. Connect. Safely.'
-export const BRAND_DESCRIPTION = 'The official campus marketplace for the CUSTECH community.'
+export const BRAND_DESCRIPTION = 'The official campus marketplace for the Osara & CUSTECH community.'
 
 export const VERIFICATION_FEE_KOBO = Number(process.env.VERIFICATION_FEE_KOBO || '100000')
 export const REFERRAL_REWARD_KOBO = Number(process.env.REFERRAL_REWARD_KOBO || '50000')
